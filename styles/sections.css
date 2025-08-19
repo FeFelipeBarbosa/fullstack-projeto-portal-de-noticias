@@ -11,8 +11,8 @@ section header {
 
         span {
             background-image: url(../assets/icons/ArrowRight.svg);
-            width: 13px;
-            height: 13px;
+            width: 16px;
+            height: 16px;
         }
 
         &:hover span{
