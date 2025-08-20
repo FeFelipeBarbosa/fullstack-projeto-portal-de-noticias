@@ -18,6 +18,10 @@
   gap: 32px;
 }
 
+.margin-top-8{
+  margin-top: 8px;
+}
+
 .text-2x1{
   font: var(--h1);
 }
